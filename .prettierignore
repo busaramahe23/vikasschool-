@@ -1,0 +1,9 @@
+node_modules
+dist
+.git
+favicon.ico
+assets/images
+*.jpg
+*.png
+*.svg
+package-lock.json

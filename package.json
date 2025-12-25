@@ -1,0 +1,22 @@
+{
+  "name": "basireddy-school-website",
+  "version": "1.0.0",
+  "description": "Sri Dinnepati Basireddy’s VIKAS School & Coaching Center Website",
+  "main": "index.html",
+  "scripts": {
+    "dev": "python -m http.server 8000",
+    "lint": "echo \"Linting not yet configured\"",
+    "format": "prettier --write ."
+  },
+  "keywords": [
+    "school",
+    "education",
+    "coaching",
+    "static-site"
+  ],
+  "author": "Vikas School team",
+  "license": "ISC",
+  "devDependencies": {
+    "prettier": "^3.7.4"
+  }
+}
